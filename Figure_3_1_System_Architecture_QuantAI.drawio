@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-14T00:00:00.000Z" agent="QuantAI" version="24.7.17" type="device">
+  <diagram id="arch_quant" name="Figure 3.1 - Quant AI System Architecture">
+    <mxGraphModel dx="1200" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="880" math="0" shadow="0">
+      <root>
+        <mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="L4" value="LAYER 4: 3-PAGE TOP-NAVIGATION UI (app/streamlit_app.py &amp; app/shared.py)" style="swimlane;whiteSpace=wrap;html=1;rounded=1;startSize=34;fillColor=#0B132B;strokeColor=#06B6D4;fontColor=#06B6D4;fontStyle=1;fontSize=13;swimlaneFillColor=#FFFFFF;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="1020" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="L4a" value="&lt;b&gt;Simple Planner &amp;amp; Instruments Guide (app/app_pages/)&lt;/b&gt;&lt;br/&gt;• Top-Nav Router (st.navigation position=&amp;quot;top&amp;quot;, collapsed sidebar)&lt;br/&gt;• Simple Planner: Goal Presets, Persona Examples &amp;amp; Plain-Ringgit Cards&lt;br/&gt;• Instruments Guide: 5-Account Visual Cheat Sheet &amp;amp; Statutory Rules" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F9FC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=12;" vertex="1" parent="L4">
+          <mxGeometry x="20" y="48" width="465" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="L4b" value="&lt;b&gt;Technical Lab — NSGA-II Workbench (technical_lab.py)&lt;/b&gt;&lt;br/&gt;• Interactive Plotly Pareto Frontier (f₁ vs. f₂) + Naïve 1/N &amp;amp; AKPK Overlays&lt;br/&gt;• Continuous TOPSIS Compromise Slider (w_L ∈ [0, 1]) &amp;amp; Cap Checks&lt;br/&gt;• HV / Spacing / CFR Quality Metrics &amp;amp; Pareto Front CSV Export" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=12;" vertex="1" parent="L4">
+          <mxGeometry x="510" y="48" width="490" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="L3" value="LAYER 3: NSGA-II EVOLUTIONARY SOLVER &amp; BENCHMARK ENGINE (pymoo 0.6.2)" style="swimlane;whiteSpace=wrap;html=1;rounded=1;startSize=34;fillColor=#16213E;strokeColor=#0284C7;fontColor=#FFFFFF;fontStyle=1;fontSize=13;swimlaneFillColor=#FFFFFF;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="235" width="1020" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="L3a" value="&lt;b&gt;Real-Coded NSGA-II Solver (engine.py)&lt;/b&gt;&lt;br/&gt;• N_pop = 100, G_max = 200, seed = 42&lt;br/&gt;• SBX (p_c = 0.90, η_c = 20) &amp;amp; Poly. Mutation (p_m = 0.20, η_m = 20)&lt;br/&gt;• 3-Stage Simplex Projection Repair (∑wᵢ = 1.0, wᵢ ≥ 0)&lt;br/&gt;• Fast Non-Dominated Sorting + Deb Constraint Domination (out['G'] ≤ 0)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=12;" vertex="1" parent="L3">
+          <mxGeometry x="20" y="48" width="600" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="L3b" value="&lt;b&gt;Baselines &amp;amp; Multi-Objective Metrics&lt;/b&gt;&lt;br/&gt;• Naive 1/N Equal Weighting (20% each)&lt;br/&gt;• Rule-Based AKPK Priority Cascade&lt;br/&gt;• Hypervolume (HV), Spacing (S), CFR (100%)&lt;br/&gt;• TOPSIS Compromise Selector" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=12;" vertex="1" parent="L3">
+          <mxGeometry x="645" y="48" width="355" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="L2" value="LAYER 2: SHARIAH FISCAL LOGIC &amp; MATHEMATICAL FORMULATION (tax_zakat.py &amp; problem.py)" style="swimlane;whiteSpace=wrap;html=1;rounded=1;startSize=34;fillColor=#1E3A5F;strokeColor=#059669;fontColor=#FFFFFF;fontStyle=1;fontSize=13;swimlaneFillColor=#FFFFFF;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="480" width="1020" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="L2a" value="&lt;b&gt;Shariah &amp;amp; LHDN Fiscal Engine (tax_zakat.py)&lt;/b&gt;&lt;br/&gt;• Piecewise SSPN Relief: min(w_SSPN · C, RM 8,000) × τ / C&lt;br/&gt;• Binary Nisab Zakat (2.5% if C ≥ RM 25,000): ASB, SSPN, GO+&lt;br/&gt;• Exempt / Paid at Source: Tabung Haji &amp;amp; KWSP Shariah" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F9FC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=12;" vertex="1" parent="L2">
+          <mxGeometry x="20" y="48" width="475" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="L2b" value="&lt;b&gt;Pymoo Bi-Objective Evaluator (problem.py)&lt;/b&gt;&lt;br/&gt;• Obj 1 (min −f₁): Net Post-Zakat Return + SSPN Tax Relief&lt;br/&gt;• Obj 2 (min −f₂): Aggregate Liquidity Index (∑ wᵢ Lᵢ)&lt;br/&gt;• Caps (out['G'] ≤ 0): g₁ (ASB ≤ RM 300k), g₂ (GO+ ≤ RM 20k)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F9FC;strokeColor=#CBD5E1;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=12;" vertex="1" parent="L2">
+          <mxGeometry x="515" y="48" width="485" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="L1" value="LAYER 1: HISTORICAL DATA &amp; STATUTORY CONFIGURATION (src/config.py, DATASET/asset data.xlsx &amp; TNG GO+.csv)" style="swimlane;whiteSpace=wrap;html=1;rounded=1;startSize=34;fillColor=#0F172A;strokeColor=#D97706;fontColor=#F59E0B;fontStyle=1;fontSize=13;swimlaneFillColor=#FFFFFF;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="695" width="1020" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="L1a" value="&lt;b&gt;Standardised Historical Yields (R)&lt;/b&gt;&lt;br/&gt;• 9-Yr Mean (2017–2025, asset data.xlsx): ASB 5.84%, TH 3.11%, KWSP 5.61%, SSPN 3.76%&lt;br/&gt;• 5-Yr Mean (2021–2025, asset data.xlsx &amp;amp; TNG GO+.csv): TNG GO+ 2.76%" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=12;" vertex="1" parent="L1">
+          <mxGeometry x="20" y="46" width="475" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="L1b" value="&lt;b&gt;Statutory Caps &amp;amp; Liquidity Vector (L)&lt;/b&gt;&lt;br/&gt;• Liquidity Vector: &lt;b&gt;L = [0.70, 0.70, 0.10, 0.20, 1.00]ᵀ&lt;/b&gt;&lt;br/&gt;• Caps: ASB RM 300k, GO+ RM 20k, SSPN RM 8k, Nisab RM 25k" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#94A3B8;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=12;" vertex="1" parent="L1">
+          <mxGeometry x="515" y="46" width="485" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="Yields (R), L &amp; Caps" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#059669;strokeWidth=2.5;endArrow=block;endFill=1;fontColor=#059669;fontStyle=1;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="L1" target="L2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" value="Fitness (f₁, f₂) &amp; G ≤ 0" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#059669;strokeWidth=2.5;endArrow=block;endFill=1;fontColor=#059669;fontStyle=1;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="L2" target="L3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" value="100-Point Pareto Front &amp; TOPSIS" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#059669;strokeWidth=2.5;endArrow=block;endFill=1;fontColor=#059669;fontStyle=1;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="L3" target="L4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" value="User Params (C, τ, w_L)" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#D97706;strokeWidth=2.5;endArrow=block;endFill=1;fontColor=#D97706;fontStyle=1;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="L4" target="L3"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="820" y="208"/><mxPoint x="820" y="208"/></Array></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

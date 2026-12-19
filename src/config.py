@@ -21,13 +21,14 @@ ASSET_INDEX: dict[str, int] = {name: i for i, name in enumerate(ASSETS)}
 
 # ---------------------------------------------------------------------------
 # Expected annual returns vector R  (decimal form)
-# Source: placeholder / illustrative values — replace with live data
+# Source: standardised historical gross yield means (DATASET/asset data.xlsx
+#         and DATASET/TNG GO+.csv; rounded to 2 d.p. from dataset averages)
 # ---------------------------------------------------------------------------
-#   ASB  : 5.25 %   (Amanah Saham Bumiputera dividend + bonus, 2023 est.)
-#   TH   : 3.10 %   (Tabung Haji hibah, illustrative)
-#   KWSP : 5.40 %   (EPF dividend, FY2023)
-#   SSPN : 3.60 %   (SSPN-i dividend, illustrative)
-#   GO+  : 3.45 %   (TNG GO+ annual equivalent, illustrative)
+#   ASB  : 5.84 %   (2017–2025 9-yr mean, 5.8444%, DATASET/asset data.xlsx)
+#   TH   : 3.11 %   (2017–2025 9-yr mean, 3.1056%, DATASET/asset data.xlsx)
+#   KWSP : 5.61 %   (2017–2025 9-yr mean, 5.6056%, DATASET/asset data.xlsx)
+#   SSPN : 3.76 %   (2017–2025 9-yr mean, 3.7556%, DATASET/asset data.xlsx)
+#   GO+  : 2.76 %   (2021–2025 5-yr mean, 2.7560%, DATASET/asset data.xlsx & TNG GO+.csv)
 RETURNS: np.ndarray = np.array([0.0584, 0.0311, 0.0561, 0.03760, 0.0276])
 
 # ---------------------------------------------------------------------------

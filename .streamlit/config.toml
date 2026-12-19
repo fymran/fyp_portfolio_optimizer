@@ -1,0 +1,125 @@
+# Emerald & Slate Dual-Mode Theme — Shariah Portfolio Optimizer
+# Supports both Light and Dark modes via the Settings appearance menu.
+
+[theme]
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "0.85rem"
+headingFontSizes = ["28px", "21px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 700
+baseRadius = "8px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+paddingTop = "1rem"
+paddingBottom = "3rem"
+
+[theme.light]
+primaryColor = "#047857"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8FAFC"
+codeBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+linkColor = "#047857"
+borderColor = "#E2E8F0"
+codeTextColor = "#065F46"
+greenColor = "#059669"
+redColor = "#DC2626"
+yellowColor = "#D97706"
+orangeColor = "#EA580C"
+blueColor = "#0284C7"
+violetColor = "#7C3AED"
+grayColor = "#64748B"
+chartCategoricalColors = [
+    "#047857",
+    "#0284C7",
+    "#D97706",
+    "#7C3AED",
+    "#E11D48",
+    "#0D9488",
+    "#64748B",
+]
+chartSequentialColors = [
+    "#ECFDF5",
+    "#D1FAE5",
+    "#A7F3D0",
+    "#6EE7B7",
+    "#34D399",
+    "#10B981",
+    "#059669",
+    "#047857",
+    "#065F46",
+    "#064E3B",
+]
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F1F5F9"
+dataframeHeaderTextColor = "#0F172A"
+
+[theme.dark]
+primaryColor = "#059669"
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#111B2E"
+codeBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+linkColor = "#34D399"
+borderColor = "#263449"
+codeTextColor = "#6EE7B7"
+greenColor = "#34D399"
+redColor = "#F87171"
+yellowColor = "#FBBF24"
+orangeColor = "#FB923C"
+blueColor = "#38BDF8"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+chartCategoricalColors = [
+    "#10B981",
+    "#38BDF8",
+    "#FBBF24",
+    "#A78BFA",
+    "#FB7185",
+    "#2DD4BF",
+    "#94A3B8",
+]
+chartSequentialColors = [
+    "#064E3B",
+    "#065F46",
+    "#047857",
+    "#059669",
+    "#10B981",
+    "#34D399",
+    "#6EE7B7",
+    "#A7F3D0",
+    "#D1FAE5",
+    "#ECFDF5",
+]
+dataframeBorderColor = "#263449"
+dataframeHeaderBackgroundColor = "#172338"
+dataframeHeaderTextColor = "#F8FAFC"
+
+[theme.sidebar]
+paddingTop = "0.75rem"
+paddingBottom = "2rem"
+
+[theme.light.sidebar]
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#E2E8F0"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+primaryColor = "#047857"
+linkColor = "#047857"
+
+[theme.dark.sidebar]
+backgroundColor = "#070C17"
+secondaryBackgroundColor = "#111B2E"
+codeBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+borderColor = "#1E293B"
+primaryColor = "#059669"
+linkColor = "#34D399"

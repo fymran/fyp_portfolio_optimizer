@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches & testing
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Office temporary lock files & local thesis backups
+~$*.docx
+~$*.pptx
+~$*.xlsx
+*_BACKUP.docx
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

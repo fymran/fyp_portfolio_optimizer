@@ -1,0 +1,54 @@
+<mxfile host="app.diagrams.net" agent="QuantAI">
+  <diagram id="exp_quant" name="Quant AI Experiment Design Flow">
+    <mxGraphModel dx="1178" dy="538" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="470" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S1" parent="1" style="swimlane;whiteSpace=wrap;html=1;rounded=1;startSize=40;fillColor=#0B132B;strokeColor=#06B6D4;fontColor=#06B6D4;fontStyle=1;fontSize=13;swimlaneFillColor=#FFFFFF;strokeWidth=2;" value="STAGE 1: SYNTHETIC PERSONA SETUP" vertex="1">
+          <mxGeometry height="390" width="340" x="30" y="40" as="geometry">
+            <mxRectangle height="40" width="290" x="30" y="40" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S1a" parent="S1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=10;" value="&lt;b&gt;Persona 1: Aiman (B40)&lt;/b&gt;&lt;br/&gt;• Capital: RM 5,000 | Tax τ = 0%&lt;br/&gt;• Below RM 25k Nisab (RM 0 Zakat)&lt;br/&gt;• Tests zero-tax SSPN avoidance" vertex="1">
+          <mxGeometry height="92" width="300" x="20" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="S1b" parent="S1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFBEB;strokeColor=#D97706;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=10;" value="&lt;b&gt;Persona 2: Farah (M40)&lt;/b&gt;&lt;br/&gt;• Capital: RM 35,000 | Tax τ = 6%&lt;br/&gt;• Active Nisab Zakat (2.5%)&lt;br/&gt;• Tests RM 8k SSPN relief cap (22.86%)" vertex="1">
+          <mxGeometry height="92" width="300" x="20" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="S1c" parent="S1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF2FF;strokeColor=#4F46E5;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=10;" value="&lt;b&gt;Persona 3: Encik Razak (T20)&lt;/b&gt;&lt;br/&gt;• Capital: RM 450,000 | Tax τ = 25%&lt;br/&gt;• Triggers ASB (RM 300k) &amp;amp; GO+ (RM 20k)&lt;br/&gt;• Tests Zakat shift &amp;amp; RM 2k tax relief" vertex="1">
+          <mxGeometry height="96" width="300" x="20" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="S2" parent="1" style="swimlane;whiteSpace=wrap;html=1;rounded=1;startSize=40;fillColor=#0284C7;strokeColor=#0284C7;fontColor=#FFFFFF;fontStyle=1;fontSize=13;swimlaneFillColor=#FFFFFF;strokeWidth=2;" value="STAGE 2: OFAT HYPERPARAMETER TUNING (EXP 1–3)" vertex="1">
+          <mxGeometry height="390" width="340" x="430" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="S2a" parent="S2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=10;" value="&lt;b&gt;Exp 1: Population Size (N_pop)&lt;/b&gt;&lt;br/&gt;• {20, 50, 100, 150, 200} at G_max = 200&lt;br/&gt;• Optimal: &lt;b&gt;N_pop = 100&lt;/b&gt; (89.9% HV gain)" vertex="1">
+          <mxGeometry height="92" width="300" x="20" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="S2b" parent="S2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=10;" value="&lt;b&gt;Exp 2: Generations (G_max)&lt;/b&gt;&lt;br/&gt;• {25, 50, 100, 200, 300} at N_pop = 100&lt;br/&gt;• Optimal: &lt;b&gt;G_max = 200&lt;/b&gt; (converged)" vertex="1">
+          <mxGeometry height="92" width="300" x="20" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="S2c" parent="S2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=10;" value="&lt;b&gt;Exp 3A &amp;amp; 3B: Operator Rates (p_c, p_m)&lt;/b&gt;&lt;br/&gt;• 4 pairs tested on Farah &amp;amp; Razak (seed=42)&lt;br/&gt;• Peak HV: &lt;b&gt;p_c = 0.90, p_m = 0.20&lt;/b&gt;" vertex="1">
+          <mxGeometry height="96" width="300" x="20" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="S3" parent="1" style="swimlane;whiteSpace=wrap;html=1;rounded=1;startSize=40;fillColor=#059669;strokeColor=#059669;fontColor=#FFFFFF;fontStyle=1;fontSize=13;swimlaneFillColor=#FFFFFF;strokeWidth=2;" value="STAGE 3: BENCHMARKING &amp; VERIFICATION (EXP 4)" vertex="1">
+          <mxGeometry height="390" width="340" x="830" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="S3a" parent="S3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=10;" value="&lt;b&gt;Comparative Baselines&lt;/b&gt;&lt;br/&gt;• Naive 1/N Equal Weighting (20% each)&lt;br/&gt;• Rule-Based AKPK Priority Cascade&lt;br/&gt;• Evaluate Net Return, Liquidity &amp;amp; Zakat" vertex="1">
+          <mxGeometry height="92" width="300" x="20" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="S3b" parent="S3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=10;" value="&lt;b&gt;Front Quality &amp;amp; Speed Metrics&lt;/b&gt;&lt;br/&gt;• Hypervolume (r = [0, 0]), Spacing (S)&lt;br/&gt;• Constraint Feasibility Rate (100.0%)&lt;br/&gt;• Interactive Runtime (2.09–2.33 s)" vertex="1">
+          <mxGeometry height="92" width="300" x="20" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="S3c" parent="S3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;fontColor=#0F172A;fontSize=11;align=left;spacingLeft=10;" value="&lt;b&gt;Functional Boundary Suite (TC-01–06)&lt;/b&gt;&lt;br/&gt;• Simplex error ≤ 1.00 × 10⁻¹²&lt;br/&gt;• GO+ ≤ RM 19.98k &amp;amp; ASB ≤ RM 299.33k&lt;br/&gt;• Verified Outcome: &lt;b&gt;6 / 6 PASS (K = 300)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="96" width="300" x="20" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="es1" edge="1" parent="1" source="S1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0B132B;strokeWidth=3;endArrow=block;endFill=1;" target="S2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="es2" edge="1" parent="1" source="S2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#0B132B;strokeWidth=3;endArrow=block;endFill=1;" target="S3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
