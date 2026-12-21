@@ -2,6 +2,9 @@
 
 **UiTM CS259 / CSP650 Final Year Project** — *Multi-Objective Portfolio Optimisation of Shariah-Compliant Local Investment Instruments Using Non-Dominated Sorting Genetic Algorithm II*
 
+- **Live Deployed Web App:** https://hafymranfypportfoliooptimizer.streamlit.app/
+- **Interactive Static Slide Deck:** `docs/index.html` (GitHub Pages: `https://fymran.github.io/fyp_portfolio_optimizer/`)
+
 This project implements a constrained bi-objective NSGA-II decision-support framework (`pymoo`) tailored to Malaysian Shariah-compliant retail savings and investment instruments. It jointly maximises net after-tax, post-Zakat annualised return ($f_1$) and aggregate portfolio liquidity ($f_2$) while enforcing Malaysian statutory ceilings and fiscal rules.
 
 ---
@@ -80,6 +83,8 @@ Run all commands from the repository root (`fyp_portfolio_optimizer`) using the 
 ---
 
 ## 5. Deployment (Streamlit Community Cloud)
+
+**Live Production URL:** https://hafymranfypportfoliooptimizer.streamlit.app/
 
 This repository is pre-configured for one-click deployment on [Streamlit Community Cloud](https://share.streamlit.io/) using `.streamlit/config.toml` and `requirements.txt` (`streamlit>=1.57.0`, `pymoo`, `plotly`, `Pillow`, `numpy`, `pandas`):
 

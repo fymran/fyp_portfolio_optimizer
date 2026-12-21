@@ -795,12 +795,17 @@ def main():
         "Questions & Live Web App Demo\nMuhammad Hafiy Imran Bin Khumaidi (2025189891)  ·  UiTM CS259",
         size=13.5, color=rgb("#D1FAE5"), bold=False, line_spacing=1.32,
     )
-    add_rect(s12, 8.35, 5.44, 3.76, 1.24, C_WHITE, C_EMERALD_BD, 1.0, rounded=True, radius=0.12)
-    add_text(
-        s12, 8.48, 5.56, 3.50, 1.02,
-        "Try the Live Prototype:\ngithub.com/fymran/fyp_portfolio_optimizer\nStreamlit Cloud: app/streamlit_app.py",
-        size=11.5, color=C_TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.28,
+    add_rect(s12, 8.20, 5.42, 3.92, 1.28, C_WHITE, C_EMERALD_BD, 1.0, rounded=True, radius=0.12)
+    tb_live = add_text(
+        s12, 8.32, 5.50, 3.68, 1.12,
+        "Try the Live Web App Now:\nhafymranfypportfoliooptimizer.streamlit.app\ngithub.com/fymran/fyp_portfolio_optimizer",
+        size=10.8, color=C_TEXT, bold=True, align=PP_ALIGN.CENTER, valign=MSO_ANCHOR.MIDDLE, line_spacing=1.32,
     )
+    # Add clickable hyperlinks on the URL lines in PowerPoint
+    tb_live.text_frame.paragraphs[1].runs[0].font.color.rgb = C_EMERALD
+    tb_live.text_frame.paragraphs[1].runs[0].hyperlink.address = "https://hafymranfypportfoliooptimizer.streamlit.app/"
+    tb_live.text_frame.paragraphs[2].runs[0].font.color.rgb = C_BLUE
+    tb_live.text_frame.paragraphs[2].runs[0].hyperlink.address = "https://github.com/fymran/fyp_portfolio_optimizer"
 
     add_notes(s12, (
         "To wrap up: this project combines official Malaysian Shariah finance rules with NSGA-II artificial intelligence "
