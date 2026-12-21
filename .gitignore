@@ -14,11 +14,16 @@ htmlcov/
 # Streamlit secrets
 .streamlit/secrets.toml
 
-# Office temporary lock files & local thesis backups
+# Office documents, local thesis drafts & local presentation exports
 ~$*.docx
 ~$*.pptx
 ~$*.xlsx
 *_BACKUP.docx
+*.docx
+*.pptx
+quant_ai_assets/
+build_fintech_ai_deck.py
+docs/THESIS_ALIGNMENT_AND_FIX_LIST.md
 
 # OS & editor clutter
 .DS_Store

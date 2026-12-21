@@ -1,11 +1,49 @@
 # Shariah-Compliant Malaysian Retail Portfolio Optimiser (NSGA-II)
 
+[![Live Streamlit App](https://img.shields.io/badge/Live%20App-Streamlit%20Cloud-047857?style=for-the-badge&logo=streamlit&logoColor=white)](https://hafymranfypportfoliooptimizer.streamlit.app/)
+[![Interactive Slides](https://img.shields.io/badge/Interactive%20Slides-GitHub%20Pages-0284C7?style=for-the-badge&logo=githubpages&logoColor=white)](https://fymran.github.io/fyp_portfolio_optimizer/)
+[![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](requirements.txt)
+[![Tests](https://img.shields.io/badge/Pytest-111%20Passed-10B981?style=for-the-badge&logo=pytest&logoColor=white)](tests/)
+
 **UiTM CS259 / CSP650 Final Year Project** — *Multi-Objective Portfolio Optimisation of Shariah-Compliant Local Investment Instruments Using Non-Dominated Sorting Genetic Algorithm II*
 
 - **Live Deployed Web App:** https://hafymranfypportfoliooptimizer.streamlit.app/
-- **Interactive Static Slide Deck:** `docs/index.html` (GitHub Pages: `https://fymran.github.io/fyp_portfolio_optimizer/`)
+- **Interactive Static Slide Deck:** [docs/index.html](docs/index.html) *(GitHub Pages: `https://fymran.github.io/fyp_portfolio_optimizer/`)*
 
 This project implements a constrained bi-objective NSGA-II decision-support framework (`pymoo`) tailored to Malaysian Shariah-compliant retail savings and investment instruments. It jointly maximises net after-tax, post-Zakat annualised return ($f_1$) and aggregate portfolio liquidity ($f_2$) while enforcing Malaysian statutory ceilings and fiscal rules.
+
+<p align="center">
+  <a href="https://hafymranfypportfoliooptimizer.streamlit.app/">
+    <img src="figures/UI_Simple_Planner.png" alt="Smart Shariah Savings Planner — Simple Planner UI" width="88%" />
+  </a>
+</p>
+
+---
+
+## Repository Structure
+
+```text
+fyp_portfolio_optimizer/
+├── app/                         # 3-page Streamlit web app (Simple Planner, Instruments Guide, Technical Lab)
+│   ├── app_pages/
+│   ├── assets/logos/            # Official Malaysian Shariah instrument SVG logos
+│   ├── shared.py
+│   └── streamlit_app.py
+├── src/                         # Core NSGA-II engine, statutory rules, baselines & evaluation metrics
+│   ├── baselines/               # Naïve 1/N & AKPK rule-based benchmarks
+│   ├── domain/                  # LHDN SSPN tax relief & Nisab Zakat logic
+│   ├── evaluation/              # HV, Schott's Spacing, CFR, TOPSIS & benchmark personas
+│   └── optimization/            # ShariahPortfolioProblem, NSGA-II engine & SimplexRepair
+├── tests/                       # 111 automated unit & integration tests (pytest)
+├── figures/                     # Thesis figures (Fig 3.1, Fig 4.1–4.9) & live UI captures
+├── docs/                        # Interactive static HTML deck (GitHub Pages), diagrams & viva Q&A proofs
+│   ├── diagrams/                # Editable Draw.io architecture & experimental flow sources
+│   └── index.html               # Self-contained 12-slide interactive web presentation
+├── scripts/                     # Figure & slide deck build scripts
+├── run_simulation.py            # Persona benchmark & baseline comparison runner
+├── run_ch4_experiments.py       # Chapter 4 parameter tuning & TC-01..TC-06 verification suite
+└── requirements.txt
+```
 
 ---
 

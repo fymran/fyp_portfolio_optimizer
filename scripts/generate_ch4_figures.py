@@ -5,14 +5,20 @@ for Chapter 4: Results and Discussions (UiTM CSP650 FYP).
 """
 
 import os
+import sys
+from pathlib import Path
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mtick
 
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 # ---------------------------------------------------------------------------
 # Global Academic Publication Styling
 # ---------------------------------------------------------------------------
-OUTPUT_DIR = "figures"
+OUTPUT_DIR = str(ROOT / "figures")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 plt.rcParams.update({

@@ -21,7 +21,7 @@ from pptx.enum.shapes import MSO_SHAPE
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.util import Inches, Pt
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 FIG_DIR = ROOT / "figures"
 LOGO_CACHE = ROOT / "quant_ai_assets" / "deck_logos"
 LOGO_CACHE.mkdir(parents=True, exist_ok=True)
